@@ -6,6 +6,8 @@ requiremetnns:
     top pointer
     max size 
 '''
+# validation? never heard of it
+# array? nahhhhh
 
 # crearing the taicket stack calss
 class TicketStack():
